@@ -1,7 +1,8 @@
 {
-  "name": "mythreeproject",
+  "name": "threejs-gltf-viewer",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "React + Three.js experiment: animated GLTF scene with orbit controls",
   "type": "module",
   "scripts": {
     "dev": "vite",
